@@ -1,0 +1,8 @@
+
+{
+  "name": "The Bay - Lilongwe",
+  "description": "A high-converting, modern luxury restaurant website for The Bay in Lilongwe, Malawi, featuring an interactive menu slideshow and specialized Tawa reservation system.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
